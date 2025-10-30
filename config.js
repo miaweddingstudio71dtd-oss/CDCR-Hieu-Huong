@@ -50,7 +50,7 @@ const WEDDING_CONFIG = {
     groomSide: {
       avatar: "assets/g1.jpg",
       name: "Phạm Hiếu  ",
-      parents: "Bố: Phạm Văn thường<br>Mẹ: Lê Thị Ngọc Lan",
+      parents: "Bố: Phạm Văn Thường<br>Mẹ: Lê Thị Ngọc Lan",
       address: "Địa chỉ:Thôn Vang Phan - Xã Lai Khê - Tp Hải phòng"
     },
     brideSide: {
